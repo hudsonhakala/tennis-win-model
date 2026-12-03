@@ -1,0 +1,361 @@
+n,worth,reason,players,match_min,spread,chart
+001,0,"video is condensed highlights, not the full match",Jelena Ostapenko vs Amanda Anisimova,69.0,,
+002,0,price hardly moved while the match was on (no in-play trading),Clara Tauson vs Mirra Andreeva,94.0,,
+003,0,thin market (median spread 5.0c): price lags the play,Andreeva vs Swiatek,111.0,0.05,20250314-W-Indian_Wells-SF-Iga_Swiatek-Mirra_Andreeva
+004,0,thin market (median spread 5.0c): price lags the play,Sabalenka vs Andreeva,105.0,0.05,20250316-W-Indian_Wells-F-Aryna_Sabalenka-Mirra_Andreeva
+005,0,thin market (median spread 5.0c): price lags the play,Eala vs Swiatek,81.0,0.05,20250326-W-Miami-QF-Alexandra_Eala-Iga_Swiatek
+006,0,not charted by the Match Charting Project,Sabalenka vs Pegula,76.0,0.03,
+007,1,,Mensik vs Djokovic,123.0,0.02,20250329-M-Miami_Masters-F-Jakub_Mensik-Novak_Djokovic
+008,0,not charted by the Match Charting Project,Zheng vs Gauff,182.0,0.04,
+009,0,"video is condensed highlights, not the full match",Gauff vs Paolini,76.0,,
+010,1,,Sinner vs Alcaraz,104.0,0.02,20250518-M-Rome_Masters-F-Jannik_Sinner-Carlos_Alcaraz
+011,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Zheng,118.0,,
+012,1,,Svitolina vs Swiatek,102.0,0.02,20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina
+013,1,,Musetti vs Tiafoe,168.0,0.01,20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe
+014,0,price hardly moved while the match was on (no in-play trading),Paul vs Alcaraz,95.0,,
+015,1,,Andreeva vs Boisson,129.0,0.02,20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva
+016,0,price hardly moved while the match was on (no in-play trading),Keys vs Gauff,128.0,,
+017,0,price hardly moved while the match was on (no in-play trading),Sinner vs Bublik,110.0,,
+018,1,,Zverev vs Djokovic,198.0,0.01,20250604-M-Roland_Garros-QF-Novak_Djokovic-Alexander_Zverev
+019,0,not charted by the Match Charting Project,Sabalenka vs Swiatek,140.0,0.02,
+020,0,not charted by the Match Charting Project,Boisson vs Gauff,70.0,0.01,
+021,1,,Musetti vs Alcaraz,145.0,0.01,20250606-M-Roland_Garros-SF-Lorenzo_Musetti-Carlos_Alcaraz
+022,1,,Sinner vs Djokovic,197.0,0.01,20250606-M-Roland_Garros-SF-Novak_Djokovic-Jannik_Sinner
+023,0,not charted by the Match Charting Project,Coco Gauff vs Aryna Sabalenka,157.0,0.02,
+024,1,,Sinner vs Alcaraz,330.0,0.01,20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz
+025,0,not charted by the Match Charting Project,Sabalenka vs Rybakina,140.0,0.09,
+026,0,not charted by the Match Charting Project,Joint vs Eala,127.0,0.03,
+027,0,price hardly moved while the match was on (no in-play trading),Amanda Anisimova vs Iga Swiatek,58.0,,
+028,1,,Jannik Sinner vs Carlos Alcaraz,184.0,0.01,20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner
+030,1,,Mboko vs Rybakina,137.0,0.02,20250806-W-Montreal-SF-Elena_Rybakina-Victoria_Mboko
+031,0,"video is condensed highlights, not the full match",Mboko vs Osaka,105.0,,
+032,0,thin market (median spread 3.0c): price lags the play,Sabalenka vs Raducanu,158.0,0.03,20250811-W-Cincinnati-R32-Emma_Raducanu-Aryna_Sabalenka
+033,1,,Sabalenka vs Rybakina,61.0,0.02,20250815-W-Cincinnati-QF-Elena_Rybakina-Aryna_Sabalenka
+034,0,price hardly moved while the match was on (no in-play trading),Raducanu vs Shibahara,55.0,,
+035,0,not charted by the Match Charting Project,Kessler vs Linette,100.0,0.03,
+036,0,not charted by the Match Charting Project,Marino vs Fernandez,58.0,0.02,
+037,0,price hardly moved while the match was on (no in-play trading),Shelton vs Buse,107.0,,
+038,1,,Nava vs Fritz,101.0,0.01,20250824-M-US_Open-R128-Taylor_Fritz-Emilio_Nava
+039,0,not charted by the Match Charting Project,Tjen vs Kudermetova,107.0,0.02,
+040,0,not charted by the Match Charting Project,Sabalenka vs Masarova,70.0,0.01,
+041,1,,Eala vs Tauson,131.0,0.02,20250824-W-US_Open-R128-Clara_Tauson-Alexandra_Eala
+042,0,not charted by the Match Charting Project,Thompson vs Moutet,134.0,0.02,
+043,0,not charted by the Match Charting Project,Aiava vs Paolini,86.0,0.01,
+044,1,,Djokovic vs Tien,115.0,0.01,20250824-M-US_Open-R128-Novak_Djokovic-Learner_Tien
+045,0,not charted by the Match Charting Project,Navone vs Giron,203.0,0.03,
+046,1,,Medvedev vs Bonzi,169.0,0.02,20250824-M-US_Open-R128-Benjamin_Bonzi-Daniil_Medvedev
+047,0,not charted by the Match Charting Project,Kvitova vs Parry,40.0,0.02,
+048,1,,Krejcikova vs Mboko,65.0,0.02,20250825-W-US_Open-R128-Victoria_Mboko-Barbora_Krejcikova
+049,0,not charted by the Match Charting Project,Humbert vs Walton,137.0,0.01,
+050,0,not charted by the Match Charting Project,Keys vs Zarazua,148.0,0.02,
+051,0,price hardly moved while the match was on (no in-play trading),Rybakina vs Pareja,52.0,,
+052,0,not charted by the Match Charting Project,Fonseca vs Kecmanovic,118.0,0.02,
+053,0,price hardly moved while the match was on (no in-play trading),Gomez vs Draper,138.0,,
+054,0,not charted by the Match Charting Project,Tiafoe vs Nishioka,129.0,0.01,
+055,0,not charted by the Match Charting Project,Passaro vs Cobolli,189.0,0.015,
+056,0,not charted by the Match Charting Project,Khachanov vs Basavareddy,153.0,0.02,
+057,1,,Williams vs Muchova,100.0,0.01,20250825-W-US_Open-R128-Venus_Williams-Karolina_Muchova
+058,0,price hardly moved while the match was on (no in-play trading),Parks vs Andreeva,45.0,,
+059,0,price hardly moved while the match was on (no in-play trading),Opelka vs Alcaraz,99.0,,
+060,0,price hardly moved while the match was on (no in-play trading),Arango vs Swiatek,50.0,,
+061,0,not charted by the Match Charting Project,Musetti vs Mpetshi Perricard,121.0,0.01,
+062,0,price hardly moved while the match was on (no in-play trading),Sinner vs Kopriva,84.0,,
+063,0,not charted by the Match Charting Project,Arnaldi vs Cerundolo,175.0,0.01,
+064,1,,Anisimova vs Birrell,61.0,0.01,20250826-W-US_Open-R128-Amanda_Anisimova-Kimberly_Birrell
+066,0,not charted by the Match Charting Project,Tsitsipas vs Muller,104.0,0.01,
+067,0,price hardly moved while the match was on (no in-play trading),O'Connell vs de Minaur,95.0,,
+068,0,not charted by the Match Charting Project,Minnen vs Osaka,69.0,0.01,
+069,0,not charted by the Match Charting Project,Monfils vs Safiullin,124.0,0.02,
+070,0,not charted by the Match Charting Project,Tomljanovic vs Gauff,148.0,0.01,
+071,0,price hardly moved while the match was on (no in-play trading),Moller vs Paul,84.0,,
+072,0,price hardly moved while the match was on (no in-play trading),Zverev vs Tabilo,107.0,,
+073,1,,Raducanu vs Tjen,49.0,0.01,20250827-W-US_Open-R64 -Emma_Raducanu-Janice_Tjen
+074,1,,Navarro vs McNally,66.0,0.01,20250827-W-US_Open-R64-Caty_Mcnally-Emma_Navarro
+075,1,,Azarenka vs Pavlyuchenkova,72.0,0.01,20250827-W-US_Open-R64-Anastasia_Pavlyuchenkova-Victoria_Azarenka
+076,1,,Djokovic vs Svajda,122.0,0.01,20250827-M-US_Open-R64-Zachary_Svajda-Novak_Djokovic
+077,0,not charted by the Match Charting Project,Bucsa vs Eala,69.0,0.01,
+078,1,,Fonseca vs Machac,97.0,0.01,20250827-M-US_Open-R64-Joao_Fonseca-Tomas_Machac
+079,0,not charted by the Match Charting Project,Pegula vs Blinkova,61.0,0.01,
+080,1,,Collignon vs Ruud,174.0,0.01,20250827-M-US_Open-R64-Casper_Ruud-Raphael_Collignon
+081,0,not charted by the Match Charting Project,Harris vs Fritz,165.0,0.01,
+082,1,,Rybakina vs Valentova,85.0,0.015,20250827-W-US_Open-R64-Elena_Rybakina-Tereza_Valentova
+083,1,,Potapova vs Andreeva,67.0,0.01,20250827-W-US_Open-R64-Anastasia_Potapova-Mirra_Andreeva
+084,1,,Jovic vs Paolini,76.0,0.01,20250827-W-US_Open-R64-Jasmine_Paolini-Iva_Jovic
+085,0,price hardly moved while the match was on (no in-play trading),Bellucci vs Alcaraz,82.0,,
+086,0,not charted by the Match Charting Project,Jacquemot vs Fernandez,113.0,0.02,
+087,0,not charted by the Match Charting Project,Struff vs Rune,168.0,0.01,
+089,0,not charted by the Match Charting Project,Sabalenka vs Kudermetova,77.0,0.01,
+090,0,not charted by the Match Charting Project,Musetti vs Goffin,118.0,0.01,
+091,0,not charted by the Match Charting Project,Lamens vs Swiatek,119.0,0.01,
+092,0,not charted by the Match Charting Project,Boyer vs Rublev,165.0,0.01,
+093,1,,Baptiste vs Osaka,69.0,0.02,20250828-W-US_Open-R64-Naomi_Osaka-Hailey_Baptiste
+094,1,,Sonmez vs Kostyuk,129.0,0.02,20250828-W-US_Open-R64-Marta_Kostyuk-Zeynep_Sonmez
+095,0,not charted by the Match Charting Project,Royer vs Shapovalov,175.0,0.02,
+096,0,price hardly moved while the match was on (no in-play trading),Sinner vs Popyrin,116.0,,
+097,0,not charted by the Match Charting Project,Riedi vs Cerundolo,178.0,0.02,
+098,0,not charted by the Match Charting Project,Khachanov vs Majchrzak,221.0,0.01,
+099,0,not charted by the Match Charting Project,Brooksby vs Cobolli,262.0,0.02,
+107,0,not charted by the Match Charting Project,Borges vs Paul,213.0,0.01,
+108,1,,Rybakina vs Raducanu,52.0,0.01,20250829-W-US_Open-R32-Elena_Rybakina-Emma_Raducanu
+109,0,price hardly moved while the match was on (no in-play trading),Darderi vs Alcaraz,80.0,,
+110,0,not charted by the Match Charting Project,Vondrousova vs Paolini,74.0,0.01,
+111,0,not charted by the Match Charting Project,Pegula vs Azarenka,84.0,0.01,
+112,0,not charted by the Match Charting Project,Mertens vs Bucsa,125.0,0.02,
+113,0,not charted by the Match Charting Project,Shelton vs Mannarino,130.0,0.01,
+121,1,,Noskova vs Muchova,117.0,0.01,20250830-W-US_Open-R32-Karolina_Muchova-Linda_Noskova
+122,1,,Kasatkina vs Osaka,81.0,0.01,20250830-W-US_Open-R32-Naomi_Osaka-Daria_Kasatkina
+123,1,,Parry vs Kostyuk,120.0,0.01,20250830-W-US_Open-R32-Diane_Parry-Marta_Kostyuk
+124,1,,Sinner vs Shapovalov,162.0,0.01,20250829-M-US_Open-R32-Denis_Shapovalov-Jannik_Sinner
+125,0,not charted by the Match Charting Project,Wong vs Rublev,151.0,0.01,
+126,1,,Kalinskaya vs Swiatek,96.0,0.01,20250815-W-Cincinnati-QF-Iga_Swiatek-Anna_Kalinskaya
+127,0,not charted by the Match Charting Project,Zverev vs Auger-Aliassime,189.0,0.01,
+128,0,not charted by the Match Charting Project,Haddad Maia vs Sakkari,62.0,0.01,
+129,0,not charted by the Match Charting Project,Bublik vs Paul,169.0,0.02,
+130,0,price hardly moved while the match was on (no in-play trading),Pegula vs Li,44.0,,
+131,0,not charted by the Match Charting Project,Mannarino vs Lehecka,152.0,0.02,
+132,0,price hardly moved while the match was on (no in-play trading),Rinderknech vs Alcaraz,103.0,,
+133,1,,Machac vs Fritz,74.0,0.01,20250901-M-US_Open-R16-Taylor_Fritz-Tomas_Machac
+134,1,,Djokovic vs Struff,85.0,0.01,20250831-M-US_Open-R16-Novak_Djokovic-Jan_Lennard_Struff
+135,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Bucsa,60.0,,
+136,0,not charted by the Match Charting Project,Rybakina vs Vondrousova,86.0,0.01,
+137,0,price hardly moved while the match was on (no in-play trading),Riedi vs de Minaur,76.0,,
+138,0,not charted by the Match Charting Project,Auger-Aliassime vs Rublev,109.0,0.01,
+139,0,not charted by the Match Charting Project,Alexandrova vs Swiatek,53.0,0.01,
+140,1,,Osaka vs Gauff,51.0,0.01,20250901-W-US_Open-R16-Coco_Gauff-Naomi_Osaka
+141,0,not charted by the Match Charting Project,Musetti vs Munar,80.0,0.01,
+142,1,,Kostyuk vs Muchova,138.0,0.01,20250901-W-US_Open-R16-Karolina_Muchova-Marta_Kostyuk
+143,0,price hardly moved while the match was on (no in-play trading),Sinner vs Bublik,66.0,,
+144,0,price hardly moved while the match was on (no in-play trading),Anisimova vs Haddad Maia,60.0,,
+145,1,,Pegula vs Krejcikova,73.0,0.01,20250902-W-US_Open-QF-Jessica_Pegula-Barbora_Krejcikova
+150,0,not charted by the Match Charting Project,Muchova vs Osaka,85.0,0.01,
+151,0,price hardly moved while the match was on (no in-play trading),Sinner vs Musetti,97.0,,
+152,1,,Sabalenka vs Pegula,105.0,0.01,20250904-W-US_Open-SF-Aryna_Sabalenka-Jessica_Pegula
+153,1,,Osaka vs Anisimova,141.0,0.01,20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka
+155,1,,Djokovic vs Alcaraz,119.0,0.01,20250905-M-US_Open-SF-Novak_Djokovic-Carlos_Alcaraz
+163,1,,Andreeva vs Mboko,51.0,0.01,20260117-W-Adelaide-F-Victoria_Mboko-Mirra_Andreeva
+164,0,thin market (median spread 3.0c): price lags the play,Gibson vs Blinkova,76.0,0.03,20260118-W-Australian_Open-R128-Anna_Blinkova-Talia_Gibson
+165,0,not charted by the Match Charting Project,Sasnovich vs Paolini,69.0,0.02,
+166,0,not charted by the Match Charting Project,Yastremska vs Ruse,109.0,0.03,
+167,0,not charted by the Match Charting Project,Sakkari vs Jeanjean,79.0,0.02,
+168,0,not charted by the Match Charting Project,Fery vs Cobolli,132.0,0.02,
+169,0,not charted by the Match Charting Project,Putintseva vs Haddad Maia,174.0,0.04,
+170,1,,Kecmanovic vs Etcheverry,235.0,0.02,20260118-M-Australian_Open-R128-Miomir_Kecmanovic-Tomas_Martin_Etcheverry
+171,0,not charted by the Match Charting Project,Svitolina vs Bucsa,69.0,0.02,
+172,0,not charted by the Match Charting Project,Schoolkate vs Moutet,158.0,0.02,
+173,0,not charted by the Match Charting Project,Zverev vs Diallo,164.0,0.01,
+174,0,thin market (median spread 3.0c): price lags the play,Jacquemot vs Kostyuk,212.0,0.03,20260118-W-Australian_Open-R128-Elsa_Jacquemot-Marta_Kostyuk
+175,0,not charted by the Match Charting Project,Tiafoe vs Kubler,139.0,0.01,
+176,0,not charted by the Match Charting Project,Zheng vs Korda,213.0,0.02,
+177,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Rakotomanga Rajaonah,77.0,,
+178,1,,Bublik vs Brooksby,125.0,0.02,20260118-M-Australian_Open-R128-Jenson_Brooksby-Alexander_Bublik
+179,0,not charted by the Match Charting Project,Bonzi vs Norrie,220.0,0.02,
+180,1,,Danilovic vs Williams,138.0,0.02,20260118-W-Australian_Open-R128-Venus_Williams-Olga_Danilovic
+186,0,price hardly moved while the match was on (no in-play trading),Gauff vs Rakhimova,99.0,,
+187,1,,Medvedev vs De Jong,173.0,0.01,20260119-M-Australian_Open-R128-Jesper_De_Jong-Daniil_Medvedev
+188,0,not charted by the Match Charting Project,Arnaldi vs Rublev,105.0,0.01,
+189,0,price hardly moved while the match was on (no in-play trading),Pegula vs Zakharova,64.0,,
+190,0,price hardly moved while the match was on (no in-play trading),McDonald vs de Minaur,108.0,,
+191,0,price hardly moved while the match was on (no in-play trading),Waltert vs Anisimova,61.0,,
+192,0,not charted by the Match Charting Project,Parks vs Eala,116.0,0.02,
+193,0,not charted by the Match Charting Project,Cerundolo vs Thompson,194.0,0.02,
+194,1,,Tien vs Giron,220.0,0.02,20260119-M-Australian_Open-R128-Learner_Tien-Marcos_Giron
+195,1,,Djere vs Wawrinka,189.0,0.02,20260119-M-Australian_Open-R128-Stan_Wawrinka-Laslo_Djere
+196,0,not charted by the Match Charting Project,Shapovalov vs Bu,135.0,0.02,
+197,0,not charted by the Match Charting Project,Starodubtseva vs Tomljanovic,151.0,0.02,
+198,1,,Vekic vs Andreeva,106.0,0.01,20260119-W-Australian_Open-R128-Mirra_Andreeva-Donna_Vekic
+199,0,not charted by the Match Charting Project,Krejcikova vs Shnaider,132.0,0.03,
+200,1,,Yuan vs Swiatek,116.0,0.01,20260119-W-Australian_Open-R128-Iga_Swiatek-Yue_Yuan
+201,0,price hardly moved while the match was on (no in-play trading),Bellucci vs Ruud,98.0,,
+202,0,price hardly moved while the match was on (no in-play trading),Martinez vs Djokovic,115.0,,
+203,0,not charted by the Match Charting Project,Popyrin vs Muller,225.0,0.02,
+204,0,thin market (median spread 3.0c): price lags the play,Fernandez vs Tjen,103.0,0.03,20260120-W-Australian_Open-R128-Leylah_Fernandez-Janice_Tjen
+205,0,thin market (median spread 3.0c): price lags the play,Oliynykova vs Keys,101.0,0.03,20260120-W-Australian_Open-R128-Madison_Keys-Oleksandra_Oliynykova
+206,0,not charted by the Match Charting Project,Pliskova vs Stephens,94.0,0.03,
+207,0,not charted by the Match Charting Project,Mpetshi Perricard vs Baez,192.0,0.01,
+208,0,not charted by the Match Charting Project,Shelton vs Humbert,158.0,0.01,
+209,0,price hardly moved while the match was on (no in-play trading),Rybakina vs Juvan,73.0,,
+210,0,not charted by the Match Charting Project,Kalinskaya vs Kartal,91.0,0.02,
+211,0,not charted by the Match Charting Project,Khachanov vs Michelsen,235.0,0.02,
+212,0,not charted by the Match Charting Project,Fonseca vs Spizzirri,159.0,0.02,
+213,0,not charted by the Match Charting Project,Osaka vs Ruzic,134.0,0.02,
+214,1,,Mochizuki vs Tsitsipas,155.0,0.02,20260102-M-United_Cup-RR-Stefanos_Tsitsipas-Shintaro_Mochizuki
+215,0,price hardly moved while the match was on (no in-play trading),Gaston vs Sinner,56.0,,
+219,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Bai,71.0,,
+220,0,not charted by the Match Charting Project,Paul vs Tirante,116.0,0.01,
+221,0,not charted by the Match Charting Project,Faria vs Rublev,160.0,0.01,
+222,1,,Potapova vs Raducanu,89.0,0.02,20260121-W-Australian_Open-R64-Anastasia_Potapova-Emma_Raducanu
+224,0,price hardly moved while the match was on (no in-play trading),Gauff vs Danilovic,78.0,,
+225,0,price hardly moved while the match was on (no in-play trading),Alcaraz vs Hanfmann,165.0,,
+226,0,not charted by the Match Charting Project,Opelka vs Davidovich Fokina,227.0,0.02,
+227,0,not charted by the Match Charting Project,Bublik vs Fucsovics,134.0,0.01,
+234,0,not charted by the Match Charting Project,Krueger vs Keys,73.0,0.01,
+235,0,price hardly moved while the match was on (no in-play trading),Pegula vs Kessler,59.0,,
+236,0,not charted by the Match Charting Project,Selekhmeteva vs Badosa,99.0,0.03,
+237,0,price hardly moved while the match was on (no in-play trading),Shelton vs Sweeny,103.0,,
+238,0,not charted by the Match Charting Project,Musetti vs Sonego,171.0,0.01,
+239,1,,Hurkacz vs Quinn,135.0,0.02,20260122-M-Australian_Open-R64-Hubert_Hurkacz-Ethan_Quinn
+240,0,price hardly moved while the match was on (no in-play trading),Maestrelli vs Djokovic,135.0,,
+241,0,not charted by the Match Charting Project,Siniakova vs Anisimova,103.0,0.01,
+242,1,,Bouzkova vs Swiatek,79.0,0.01,20260122-W-Australian_Open-R64-Iga_Swiatek-Marie_Bouzkova
+243,0,price hardly moved while the match was on (no in-play trading),Kopriva vs Fritz,118.0,,
+244,0,price hardly moved while the match was on (no in-play trading),Duckworth vs Sinner,103.0,,
+245,0,price hardly moved while the match was on (no in-play trading),Osaka vs Cirstea,112.0,,
+246,1,,Rybakina vs Gracheva,73.0,0.02,20260122-W-Australian_Open-R64-Elena_Rybakina-Varvara_Gracheva
+247,0,not charted by the Match Charting Project,Bartunkova vs Bencic,131.0,0.02,
+248,0,winner's price never settles at 99c,Gea vs Wawrinka,273.0,,
+249,0,winner's price never settles at 99c,Machac vs Tsitsipas,189.0,,
+250,0,winner's price never settles at 99c,Shapovalov vs Cilic,129.0,,
+251,1,,Munar vs Ruud,142.0,0.02,20260122-M-Australian_Open-R64-Casper_Ruud-Jaume_Munar
+252,1,,Tien vs Borges,125.0,0.01,20260123-M-Australian_Open-R32-Learner_Tien-Nuno_Borges
+253,0,not charted by the Match Charting Project,Mboko vs Tauson,139.0,0.01,
+254,0,not charted by the Match Charting Project,Sabalenka vs Potapova,122.0,0.01,
+255,0,not charted by the Match Charting Project,Medvedev vs Marozsan,223.0,0.01,
+256,0,not charted by the Match Charting Project,Sonmez vs Putintseva,155.0,0.02,
+257,0,price hardly moved while the match was on (no in-play trading),Alcaraz vs Moutet,121.0,,
+258,0,not charted by the Match Charting Project,Gauff vs Baptiste,104.0,0.01,
+259,1,,Jovic vs Paolini,107.0,0.01,20260123-W-Australian_Open-R32-Jasmine_Paolini-Iva_Jovic
+260,0,not charted by the Match Charting Project,Cerundolo vs Rublev,128.0,0.01,
+261,1,,Svitolina vs Shnaider,90.0,0.01,20260123-W-Australian_Open-R32-Diana_Shnaider-Elina_Svitolina
+262,1,,Tiafoe vs de Minaur,159.0,0.01,20260123-M-Australian_Open-R32-Alex_De_Minaur-Frances_Tiafoe
+263,0,not charted by the Match Charting Project,Zverev vs Norrie,159.0,0.01,
+264,0,not charted by the Match Charting Project,Bublik vs Etcheverry,148.0,0.01,
+265,1,,Ruse vs Andreeva,94.0,0.01,20260123-W-Australian_Open-R32-Mirra_Andreeva-Elena_Gabriela_Ruse
+266,0,not charted by the Match Charting Project,Pliskova vs Keys,76.0,0.01,
+267,0,price hardly moved while the match was on (no in-play trading),Stearns vs Anisimova,71.0,,
+268,0,not charted by the Match Charting Project,Musetti vs Machac,262.0,0.01,
+269,1,,Spizzirri vs Sinner,208.0,0.01,20260124-M-Australian_Open-R32-Jannik_Sinner-Eliot_Spizzirri
+271,0,not charted by the Match Charting Project,Wawrinka vs Fritz,167.0,0.01,
+272,1,,Noskova vs Wang,87.0,0.02,20260124-W-Australian_Open-R32-Linda_Noskova-Xin_Yu_Wang
+273,1,,Kalinskaya vs Swiatek,94.0,0.01,20260124-W-Australian_Open-R32-Iga_Swiatek-Anna_Kalinskaya
+274,0,price hardly moved while the match was on (no in-play trading),Van de Zandschulp vs Djokovic,151.0,,
+275,1,,Rybakina vs Valentova,82.0,0.01,20260124-W-Australian_Open-R32-Elena_Rybakina-Tereza_Valentova
+276,1,,Mensik vs Quinn,146.0,0.01,20260124-M-Australian_Open-R32-Ethan_Quinn-Jakub_Mensik
+277,0,not charted by the Match Charting Project,Cilic vs Ruud,178.0,0.01,
+288,1,,Musetti vs Fritz,123.0,0.01,20260126-M-Australian_Open-R16-Taylor_Fritz-Lorenzo_Musetti
+289,0,not charted by the Match Charting Project,Rybakina vs Mertens,74.0,0.01,
+290,0,price hardly moved while the match was on (no in-play trading),Darderi vs Sinner,126.0,,
+291,0,price hardly moved while the match was on (no in-play trading),Inglis vs Swiatek,72.0,,
+292,0,not charted by the Match Charting Project,Shelton vs Ruud,150.0,0.01,
+293,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Jovic,89.0,,
+294,1,,Zverev vs Tien,191.0,0.01,20260127-M-Australian_Open-QF-Alexander_Zverev-Learner_Tien
+295,1,,Gauff vs Svitolina,55.0,0.01,20260127-W-Australian_Open-QF-Coco_Gauff-Elina_Svitolina
+296,1,,Alcaraz vs de Minaur,132.0,0.01,20260127-M-Australian_Open-QF-Carlos_Alcaraz-Alex_De_Minaur
+297,1,,Rybakina vs Swiatek,95.0,0.01,20260128-W-Australian_Open-QF-Elena_Rybakina-Iga_Swiatek
+298,1,,Pegula vs Anisimova,91.0,0.01,20260127-W-Australian_Open-QF-Amanda_Anisimova-Jessica_Pegula
+299,1,,Musetti vs Djokovic,128.0,0.01,20260128-M-Australian_Open-QF-Novak_Djokovic-Lorenzo_Musetti
+300,1,,Shelton vs Sinner,143.0,0.01,20260128-M-Australian_Open-QF-Jannik_Sinner-Ben_Shelton
+301,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Svitolina,75.0,,
+307,0,not charted by the Match Charting Project,Bejlek vs Alexandrova,84.0,0.01,
+308,0,not charted by the Match Charting Project,Muchova vs Mboko,78.0,0.01,
+309,0,not charted by the Match Charting Project,Svitolina vs Pegula,63.0,0.01,
+310,0,not charted by the Match Charting Project,Bucsa vs Frech,113.0,0.01,
+311,0,not charted by the Match Charting Project,Sabalenka vs Rybakina,130.0,0.01,
+312,0,not charted by the Match Charting Project,Sabalenka vs Gauff,112.0,0.01,
+313,0,not charted by the Match Charting Project,Pegula vs Starodubtseva,68.0,0.01,
+314,1,,Andreeva vs Kostyuk,69.0,0.01,20260502-W-Madrid-F-Marta_Kostyuk-Mirra_Andreeva
+315,0,not charted by the Match Charting Project,Gauff vs Svitolina,147.0,0.01,
+317,1,,Kostyuk vs Andreeva,69.0,0.01,20260604-W-Roland_Garros-SF-Marta_Kostyuk-Mirra_Andreeva
+318,1,,Shnaider vs Chwalinska,107.0,0.01,20260604-W-Roland_Garros-SF-Maja_Chwalinska-Diana_Shnaider
+319,0,not charted by the Match Charting Project,Mensik vs Zverev,108.0,0.01,
+320,1,,Andreeva vs Chwalinska,70.0,0.01,20260606-W-Roland_Garros-F-Maja_Chwalinska-Mirra_Andreeva
+321,1,,Zverev vs Cobolli,214.0,0.01,20260430-M-Madrid_Masters-QF-Alexander_Zverev-Flavio_Cobolli
+322,0,not charted by the Match Charting Project,Donna Vekic vs Emma Raducanu,96.0,0.02,
+323,0,not charted by the Match Charting Project,Eala vs Rybakina,76.0,0.01,
+324,0,not charted by the Match Charting Project,Sabalenka vs Pegula,111.0,0.01,
+325,0,not charted by the Match Charting Project,Pegula vs Noskova,100.0,0.01,
+326,0,not charted by the Match Charting Project,Sinner vs Kecmanovic,210.0,0.01,
+327,1,,Williams vs Joint,142.0,0.01,20260630-W-Wimbledon-R128-Maya_Joint-Serena_Williams
+328,0,not charted by the Match Charting Project,Wawrinka vs Berrettini,269.0,0.01,
+329,0,not charted by the Match Charting Project,Eala vs Swiatek,134.0,0.01,
+330,0,not charted by the Match Charting Project,Auger-Aliassime vs Djokovic,315.0,0.01,
+332,1,,Muchova vs Noskova,147.0,0.01,20260711-W-Wimbledon-F-Linda_Noskova-Karolina_Muchova
+333,0,not charted by the Match Charting Project,Sinner vs Zverev,226.0,0.01,
+334,0,not charted by the Match Charting Project,Pegula vs Eala,86.0,0.01,
+335,1,,Swiatek vs Rybakina,67.0,0.01,20260813-W-Toronto-F-Elena_Rybakina-Iga_Swiatek
+346,0,price hardly moved while the match was on (no in-play trading),Sabalenka vs Osorio,73.0,,
+347,0,not charted by the Match Charting Project,Zheng vs Liutova,118.0,0.01,
+348,0,not charted by the Match Charting Project,Navarro vs Boisson,142.0,0.01,
+349,0,not charted by the Match Charting Project,Tsitsipas vs Fils,137.0,0.01,
+350,0,not charted by the Match Charting Project,Virtanen vs Rublev,168.0,0.01,
+351,0,not charted by the Match Charting Project,Safiullin vs Alcaraz,113.0,0.01,
+352,0,not charted by the Match Charting Project,Berrettini vs Wawrinka,123.0,0.01,
+353,0,not charted by the Match Charting Project,Borges vs Tien,83.0,0.01,
+354,0,price hardly moved while the match was on (no in-play trading),Swiatek vs Wang,69.0,,
+355,0,not charted by the Match Charting Project,Shelton vs Griekspoor,126.0,0.01,
+356,0,not charted by the Match Charting Project,Dimitrov vs Popyrin,162.0,0.01,
+357,0,not charted by the Match Charting Project,Auger-Aliassime vs Hijikata,167.0,0.01,
+358,0,not charted by the Match Charting Project,Osaka vs Zakharova,108.0,0.01,
+359,0,not charted by the Match Charting Project,Comesana vs Cobolli,197.0,0.01,
+360,0,price hardly moved while the match was on (no in-play trading),Frodin vs Rybakina,66.0,,
+361,0,price hardly moved while the match was on (no in-play trading),Andreeva vs Tjen,51.0,,
+371,0,price hardly moved while the match was on (no in-play trading),Pegula vs Kenin,46.0,,
+372,0,price hardly moved while the match was on (no in-play trading),Pegula vs Kenin,46.0,,
+373,0,price hardly moved while the match was on (no in-play trading),Medvedev vs Gorzny,101.0,,
+374,0,not charted by the Match Charting Project,Merida vs Rublev,127.0,0.01,
+375,0,not charted by the Match Charting Project,Kostyuk vs Stephens,73.0,0.01,
+376,0,not charted by the Match Charting Project,Shelton vs Hurkacz,159.0,0.01,
+377,0,not charted by the Match Charting Project,Maria vs Ostapenko,91.0,0.01,
+383,0,not charted by the Match Charting Project,Berrettini vs Navone,168.0,0.01,
+384,0,not charted by the Match Charting Project,Faria vs Alcaraz,175.0,0.01,
+385,0,price hardly moved while the match was on (no in-play trading),Swiatek vs Podoroska,61.0,,
+386,0,not charted by the Match Charting Project,Osaka vs Siniakova,99.0,0.01,
+387,0,not charted by the Match Charting Project,Auger-Aliassime vs Khachanov,152.0,0.01,
+388,0,not charted by the Match Charting Project,Tagger vs Anisimova,70.0,0.01,
+389,0,not charted by the Match Charting Project,Struff vs Cerundolo,181.0,0.01,
+390,0,price hardly moved while the match was on (no in-play trading),Fritz vs Bellucci,84.0,,
+391,0,price hardly moved while the match was on (no in-play trading),Oliynykova vs Eala,51.0,,
+392,0,not charted by the Match Charting Project,Zheng vs Putintseva,127.0,0.01,
+393,0,not charted by the Match Charting Project,Popyrin vs Tabilo,156.0,0.01,
+394,0,price hardly moved while the match was on (no in-play trading),Andreeva vs Lys,56.0,,
+395,0,not charted by the Match Charting Project,Van de Zandschulp vs de Minaur,133.0,0.01,
+396,1,,Jovic vs Jones,96.0,0.01,20260903-W-US_Open-R64-Francesca_Jones-Iva_Jovic
+397,0,not charted by the Match Charting Project,Badosa vs Gauff,106.0,0.01,
+398,0,not charted by the Match Charting Project,Monfils vs Tien,114.0,0.01,
+399,0,price hardly moved while the match was on (no in-play trading),Bouzas Maneiro vs Rybakina,55.0,,
+411,0,not charted by the Match Charting Project,Etcheverry vs Navone,119.0,0.01,
+412,0,not charted by the Match Charting Project,Michelsen vs Merida,107.0,0.01,
+413,0,not charted by the Match Charting Project,Vacherot vs Tiafoe,101.0,0.01,
+414,0,not charted by the Match Charting Project,Svitolina vs Kalinskaya,97.0,0.01,
+415,0,not charted by the Match Charting Project,Shelton vs Shapovalov,156.0,0.01,
+416,0,not charted by the Match Charting Project,Potapova vs Anisimova,88.0,0.01,
+417,0,not charted by the Match Charting Project,Keys vs Zheng,119.0,0.01,
+418,1,,Andreeva vs Bartunkova,83.0,0.01,20260905-W-US_Open-R32-Nikola_Bartunkova-Mirra_Andreeva
+419,0,not charted by the Match Charting Project,Fritz vs Cerundolo,177.0,0.01,
+420,0,not charted by the Match Charting Project,Blockx vs Cobolli,140.0,0.01,
+421,0,not charted by the Match Charting Project,Swiatek vs Bouzkova,127.0,0.01,
+422,1,,Bucsa vs Gauff,82.0,0.01,20260905-W-US_Open-R32-Coco_Gauff-Cristina_Bucsa
+423,0,not charted by the Match Charting Project,Darderi vs Sweeny,109.0,0.01,
+425,0,not charted by the Match Charting Project,Osaka vs Mertens,133.0,0.01,
+426,0,not charted by the Match Charting Project,Bergs vs Van de Zandschulp,213.0,0.01,
+427,1,,Jovic vs Eala,153.0,0.01,20260905-W-US_Open-R32-Alexandra_Eala-Iva_Jovic
+428,1,,Jovic vs Eala,53.0,0.01,20260905-W-US_Open-R32-Alexandra_Eala-Iva_Jovic
+429,1,,Starodubtseva vs Rybakina,100.0,0.01,20260905-W-US_Open-R32-Elena_Rybakina-Yuliia_Starodubtseva
+430,0,not charted by the Match Charting Project,Zverev vs Tabilo,125.0,0.01,
+431,0,not charted by the Match Charting Project,Mensik vs Tien,174.0,0.01,
+432,0,not charted by the Match Charting Project,Sabalenka vs Townsend,62.0,0.01,
+434,0,not charted by the Match Charting Project,Paul vs Alcaraz,111.0,0.01,
+435,0,not charted by the Match Charting Project,Michelsen vs Etcheverry,133.0,0.01,
+436,0,not charted by the Match Charting Project,Medvedev vs Tiafoe,177.0,0.01,
+437,0,not charted by the Match Charting Project,Pegula vs Cirstea,74.0,0.01,
+438,0,not charted by the Match Charting Project,Shelton vs Tsitsipas,86.0,0.01,
+439,0,not charted by the Match Charting Project,Kalinskaya vs Navarro,63.0,0.01,
+440,1,,Andreeva vs Potapova,128.0,0.01,20260907-W-US_Open-R16-Anastasia_Potapova-Mirra_Andreeva
+441,0,not charted by the Match Charting Project,Swiatek vs Zheng,89.0,0.01,
+442,1,,Osaka vs Rybakina,54.0,0.01,20260907-W-US_Open-R16-Elena_Rybakina-Naomi_Osaka
+443,0,not charted by the Match Charting Project,Cerundolo vs Blockx,156.0,0.01,
+444,1,,Jovic vs Gauff,79.0,0.01,20260907-W-US_Open-R16-Coco_Gauff-Iva_Jovic
+445,0,not charted by the Match Charting Project,Khachanov vs Tien,187.0,0.01,
+446,0,not charted by the Match Charting Project,Gea vs Van de Zandschulp,250.0,0.01,
+447,0,price hardly moved while the match was on (no in-play trading),Zverev vs Darderi,129.0,,
+448,0,not charted by the Match Charting Project,Sabalenka vs Noskova,153.0,0.01,
+449,0,not charted by the Match Charting Project,Tiafoe vs Michelsen,234.0,0.01,
+450,0,not charted by the Match Charting Project,Pegula vs Navarro,135.0,0.01,
+452,0,not charted by the Match Charting Project,Zheng vs Rybakina,108.0,0.01,
+453,1,,Andreeva vs Gauff,124.0,0.01,20260909-W-US_Open-QF-Coco_Gauff-Mirra_Andreeva
+454,0,not charted by the Match Charting Project,Zverev vs Van de Zandschulp,117.0,0.01,
+455,0,not charted by the Match Charting Project,Sabalenka vs Pegula,69.0,0.01,
+456,0,not charted by the Match Charting Project,Gauff vs Rybakina,103.0,0.01,
+457,0,not charted by the Match Charting Project,Zverev vs Khachanov,156.0,0.01,
+458,0,not charted by the Match Charting Project,Tiafoe vs Shelton,158.0,0.01,
+459,0,not charted by the Match Charting Project,Sabalenka vs Rybakina,113.0,0.01,
+460,0,not charted by the Match Charting Project,Zverev vs Shelton,202.0,0.01,

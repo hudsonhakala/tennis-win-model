@@ -1,0 +1,4 @@
+# Everything the project's scripts need:  pip install -r requirements.txt
+requests
+numpy
+-r requirements-tennis.txt
