@@ -1,0 +1,17 @@
+match,players,winner,video,games,backtest_trades,backtest_won,backtest_pnl,replay_trades,replay_won,replay_pnl
+007,Mensik vs Djokovic,Jakub Mensik,full broadcast,21,8,1,-3.96,10,3,-2.78
+010,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,15,9,1,-3.56,5,3,0.43
+012,Svitolina vs Swiatek,Iga Swiatek,set breaks cut,16,2,2,0.31,1,1,0.15
+013,Musetti vs Tiafoe,Lorenzo Musetti,full broadcast,28,14,14,2.75,25,25,4.31
+015,Andreeva vs Boisson,Lois Boisson,full broadcast,18,0,0,0.0,10,10,5.88
+018,Zverev vs Djokovic,Novak Djokovic,full broadcast,33,33,0,-13.91,28,0,-12.49
+021,Musetti vs Alcaraz,Carlos Alcaraz,full broadcast,28,0,0,0.0,17,17,4.69
+022,Sinner vs Djokovic,Jannik Sinner,full broadcast,31,0,0,0.0,11,11,1.42
+024,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,57,0,0,0.0,18,17,9.73
+028,Jannik Sinner vs Carlos Alcaraz,Jannik Sinner,full broadcast,35,6,5,1.94,22,20,9.1
+030,Mboko vs Rybakina,Victoria Mboko,edited (breaks cut),25,0,0,0.0,0,0,0
+041,Eala vs Tauson,Alexandra Eala,edited (breaks cut),22,5,3,0.29,0,0,0
+064,Anisimova vs Birrell,Amanda Anisimova,edited (breaks cut),13,8,0,-0.9,1,1,0.13
+083,Potapova vs Andreeva,Mirra Andreeva,edited (breaks cut),8,1,1,0.12,0,0,0
+093,Baptiste vs Osaka,Naomi Osaka,set breaks cut,8,4,0,-0.65,6,0,-0.92
+108,Rybakina vs Raducanu,Elena Rybakina,edited (breaks cut),11,7,0,-1.12,1,0,-0.23
