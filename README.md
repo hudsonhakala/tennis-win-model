@@ -36,7 +36,7 @@ python build_dataset.py && python train_model.py
 
 See `guides/TENNIS_TRACKER_GUIDE.md` for the tracker's options and court calibration.
 
-## Paper trading results (2026-12-03, 16 matches)
+## Paper trading results (2026-12-03, 19 matches)
 
 Rule: buy one contract at the Kalshi ask whenever the model's win probability is 5c or
 more above it, pay the taker fee, hold to the end of the match. No real orders.
@@ -44,10 +44,10 @@ more above it, pay the taker fee, hold to the end of the match. No real orders.
 | | Backtest | As-if-live replay |
 |---|---|---|
 | How it's run | `train_model.py`: leave-one-match-out cross-validation; weight decay picked without the held-out match | `live_trade.py replay NNN`: model refitted without the match; tracking revealed point by point; who-is-who from tracking, not the chart |
-| Trades | 97 in 11 matches | 155 in 13 matches |
-| Won | 27 | 108 |
-| Profit at 1 contract per trade | −18.69 $ | +19.42 $ |
-| Matches up / down | 5 / 6 | 9 / 4 |
+| Trades | 229 in 17 matches | 252 in 16 matches |
+| Won | 131 | 186 |
+| Profit at 1 contract per trade | +12.58 $ (90% range −23.86 to +50.55) | +51.60 $ |
+| Matches up / down | 9 / 8 | 9 / 7 |
 
 Per match: [`results/paper_trading_by_match.csv`](results/paper_trading_by_match.csv).
 Every replay trade: [`results/replay_trades.csv`](results/replay_trades.csv).
@@ -55,18 +55,22 @@ Every replay trade: [`results/replay_trades.csv`](results/replay_trades.csv).
 What this does and doesn't show:
 
 - **No evidence of an edge yet.** Within a match the model backs the same player game after
-  game, so its trades in that match nearly all win or all lose (013: 25 of 25 won; 018: 0 of
-  28). That makes each total about a dozen independent bets, and one match (018) swings
-  either total by about 13 $.
-- **The two runs disagree in sign.** The replay reuses the saved model's weight-decay
-  setting, which was chosen with all 16 matches included, so it's somewhat optimistic. The
-  backtest is the cleaner number.
-- **Prediction quality:** market price + motion features predicts the winner worse than
-  the market price alone, by +0.10 log loss per match (90% range +0.02 to +0.20).
+  game, so its trades in that match nearly all win or all lose (024 in the replay: 50 of 50
+  won, +30.60 $; 018: 0 of 25). Each total is really about 17 independent bets, and the
+  backtest came out 9 matches up, 8 down.
+- **The totals are unstable.** Adding three matches (170, 178, 180) moved the backtest from
+  −18.69 $ to +12.58 $.
+- **The replay is optimistic.** It reuses the saved model's weight-decay setting (now 0.01,
+  the weakest on offer), which was chosen with all 19 matches included. The backtest is the
+  cleaner number.
+- **Prediction quality:** market price + motion features still predicts the winner a little
+  worse than the market price alone: +0.036 log loss per match (90% range −0.030 to
+  +0.107). Where the model disagrees with the market, the price doesn't move its way
+  over the next 3 games (correlation −0.04, 90% range −0.12 to +0.05).
 - **Who-is-who live works:** in the replays, tracking alone named the players correctly on
   94–100% of points at the games it traded.
-- **Timing caveat:** 7 of the 16 videos have changeovers or set breaks edited out, so their
-  video-to-price timing is less certain (marked in the CSV). Another 31 charted matches were
+- **Timing caveat:** 7 of the 19 videos have changeovers or set breaks edited out, so their
+  video-to-price timing is less certain (marked in the CSV). Another 34 charted matches were
   skipped because edited videos couldn't be lined up with the prices at all.
 
 ## Data sources
