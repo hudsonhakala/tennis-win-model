@@ -1,20 +1,44 @@
-match,players,winner,video,games,backtest_trades,backtest_won,backtest_pnl,replay_trades,replay_won,replay_pnl
-007,Mensik vs Djokovic,Jakub Mensik,full broadcast,21,8,3,-1.37,12,4,-2.76
-010,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,15,11,0,-5.75,6,3,-0.25
-012,Svitolina vs Swiatek,Iga Swiatek,set breaks cut,16,0,0,0.0,2,1,-0.02
-013,Musetti vs Tiafoe,Lorenzo Musetti,full broadcast,28,19,19,3.65,24,24,4.25
-015,Andreeva vs Boisson,Lois Boisson,full broadcast,18,0,0,0.0,11,11,6.82
-018,Zverev vs Djokovic,Novak Djokovic,full broadcast,33,29,0,-13.68,25,0,-12.28
-021,Musetti vs Alcaraz,Carlos Alcaraz,full broadcast,28,1,1,0.35,23,23,5.71
-022,Sinner vs Djokovic,Jannik Sinner,full broadcast,31,16,16,1.97,12,12,1.5
-024,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,57,15,15,7.51,50,50,30.6
-028,Jannik Sinner vs Carlos Alcaraz,Jannik Sinner,full broadcast,35,17,14,5.17,23,22,10.16
-030,Mboko vs Rybakina,Victoria Mboko,edited (breaks cut),25,6,6,3.74,0,0,0
-041,Eala vs Tauson,Alexandra Eala,edited (breaks cut),22,13,5,-2.69,0,0,0
-064,Anisimova vs Birrell,Amanda Anisimova,edited (breaks cut),13,9,0,-1.06,1,1,0.13
-083,Potapova vs Andreeva,Mirra Andreeva,edited (breaks cut),8,1,1,0.12,0,0,0
-093,Baptiste vs Osaka,Naomi Osaka,set breaks cut,8,6,0,-0.82,6,0,-0.92
-108,Rybakina vs Raducanu,Elena Rybakina,edited (breaks cut),11,6,0,-1.05,1,0,-0.23
-170,Kecmanovic vs Etcheverry,Tomas Martin Etcheverry,full broadcast,36,34,34,13.03,28,28,9.81
-178,Bublik vs Brooksby,Alexander Bublik,full broadcast,21,21,0,-2.01,21,0,-2.05
-180,Danilovic vs Williams,Olga Danilovic,full broadcast,24,17,17,5.47,7,7,1.13
+match,players,winner,video,games,backtest_trades,backtest_won,backtest_pnl,replay_trades,replay_won,replay_pnl,replay_who_is_who
+007,Mensik vs Djokovic,Jakub Mensik,full broadcast,21,14,14,8.66,13,13,7.81,100%
+010,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,15,3,0,-1.8,1,0,-0.64,96%
+012,Svitolina vs Swiatek,Iga Swiatek,set breaks cut,16,1,0,-0.13,2,1,-0.02,94%
+013,Musetti vs Tiafoe,Lorenzo Musetti,full broadcast,28,7,0,-1.89,3,0,-0.8,100%
+015,Andreeva vs Boisson,Lois Boisson,full broadcast,18,4,4,2.58,5,5,3.25,100%
+018,Zverev vs Djokovic,Novak Djokovic,full broadcast,33,28,0,-12.49,16,0,-8.47,100%
+021,Musetti vs Alcaraz,Carlos Alcaraz,full broadcast,28,24,24,5.56,22,22,5.63,100%
+022,Sinner vs Djokovic,Jannik Sinner,full broadcast,31,3,3,0.56,3,3,0.57,98%
+024,Sinner vs Alcaraz,Carlos Alcaraz,full broadcast,57,5,3,0.49,9,7,3.04,98%
+028,Jannik Sinner vs Carlos Alcaraz,Jannik Sinner,full broadcast,35,19,4,-5.82,6,3,-0.41,100%
+030,Mboko vs Rybakina,Victoria Mboko,edited (breaks cut),25,3,1,-0.9,0,0,0,
+041,Eala vs Tauson,Alexandra Eala,edited (breaks cut),22,0,0,0.0,0,0,0,
+064,Anisimova vs Birrell,Amanda Anisimova,edited (breaks cut),13,5,0,-0.69,1,1,0.13,100%
+083,Potapova vs Andreeva,Mirra Andreeva,edited (breaks cut),8,1,1,0.08,0,0,0,
+093,Baptiste vs Osaka,Naomi Osaka,set breaks cut,8,5,0,-0.6,4,0,-0.54,95%
+108,Rybakina vs Raducanu,Elena Rybakina,edited (breaks cut),11,2,0,-0.23,1,0,-0.23,100%
+170,Kecmanovic vs Etcheverry,Tomas Martin Etcheverry,full broadcast,36,29,29,10.98,23,23,8.34,99%
+178,Bublik vs Brooksby,Alexander Bublik,full broadcast,21,15,0,-1.65,2,0,-0.29,100%
+180,Danilovic vs Williams,Olga Danilovic,full broadcast,24,20,20,7.03,7,7,1.13,100%
+194,Tien vs Giron,Learner Tien,set breaks cut,21,17,1,-7.12,4,3,0.58,14%
+198,Vekic vs Andreeva,Mirra Andreeva,set breaks cut,22,7,0,-1.19,1,0,-0.11,75%
+222,Potapova vs Raducanu,Anastasia Potapova,set breaks cut,13,10,10,5.31,1,0,-0.56,0%
+239,Hurkacz vs Quinn,Ethan Quinn,full broadcast,13,10,10,4.67,11,11,5.31,100%
+242,Bouzkova vs Swiatek,Iga Swiatek,full broadcast,9,3,0,-0.29,0,0,0,100%
+259,Jovic vs Paolini,Iva Jovic,full broadcast,18,3,0,-1.07,4,0,-1.54,100%
+261,Svitolina vs Shnaider,Elina Svitolina,set breaks cut,19,4,4,1.42,4,4,1.4,93%
+265,Ruse vs Andreeva,Mirra Andreeva,set breaks cut,14,1,0,-0.14,2,0,-0.42,100%
+272,Noskova vs Wang,Xinyu Wang,full broadcast,12,5,5,1.96,0,0,0,
+273,Kalinskaya vs Swiatek,Iga Swiatek,set breaks cut,18,0,0,0.0,0,0,0,88%
+275,Rybakina vs Valentova,Elena Rybakina,full broadcast,11,0,0,0.0,0,0,0,93%
+288,Musetti vs Fritz,Lorenzo Musetti,full broadcast,15,14,14,3.84,13,13,3.84,100%
+294,Zverev vs Tien,Alexander Zverev,full broadcast,31,12,12,2.61,6,6,1.62,89%
+295,Gauff vs Svitolina,Elina Svitolina,set breaks cut,13,4,0,-1.77,4,0,-1.82,100%
+297,Rybakina vs Swiatek,Elena Rybakina,full broadcast,15,0,0,0.0,0,0,0,100%
+298,Pegula vs Anisimova,Jessica Pegula,set breaks cut,18,12,12,2.59,5,5,1.18,100%
+299,Musetti vs Djokovic,Novak Djokovic,full broadcast,18,3,3,0.9,8,8,2.94,97%
+300,Shelton vs Sinner,Jannik Sinner,full broadcast,9,8,0,-0.63,9,0,-0.83,100%
+317,Kostyuk vs Andreeva,Mirra Andreeva,edited (breaks cut),13,4,0,-1.01,1,1,0.25,100%
+327,Williams vs Joint,Maya Joint,full broadcast,26,9,9,3.74,3,3,1.11,99%
+332,Muchova vs Noskova,Linda Noskova,full broadcast,24,15,12,3.14,6,3,0.32,98%
+418,Andreeva vs Bartunkova,Mirra Andreeva,edited (breaks cut),18,3,0,-0.5,0,0,0,100%
+440,Andreeva vs Potapova,Mirra Andreeva,edited (breaks cut),24,8,0,-2.46,1,0,-0.3,100%
+453,Andreeva vs Gauff,Coco Gauff,edited (breaks cut),24,19,18,7.13,1,1,0.62,100%
