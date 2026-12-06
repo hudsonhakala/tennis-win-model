@@ -9,6 +9,7 @@ court position, fatigue) predict the winner better than the market price alone.
 | Step | Script | Output |
 |---|---|---|
 | Download Kalshi prices | `download_tennis_prices.py` | `odds_data/` |
+| Download more full-match videos that pass those checks | `download_new_matches.py` (list: `new_matches.csv`) | `~/Desktop/Tennis Matches/` |
 | Pick videos worth tracking (charted, full match, liquid market) | `worth_tracking.py` | `worth_tracking.csv` |
 | Track players in every video | `track_all.py run --usable-only` (runs `tennis_tracker.py`) | `motion_data/` |
 | Points, servers and ends from the tracks | `match_points.py` | (used by the next step) |

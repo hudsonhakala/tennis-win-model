@@ -1,4 +1,7 @@
 # Everything the project's scripts need:  pip install -r requirements.txt
 requests
 numpy
+# download_new_matches.py: older yt-dlp releases fail YouTube's JS challenge ("Requested format is not available")
+yt-dlp>=2026.11.23
+imageio-ffmpeg
 -r requirements-tennis.txt
